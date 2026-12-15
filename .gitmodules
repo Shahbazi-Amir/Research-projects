@@ -1,3 +1,6 @@
 [submodule "Self-Structuring-Object-Cognition"]
 	path = Self-Structuring-Object-Cognition
 	url = https://github.com/Shahbazi-Amir/Self-Structuring-Object-Cognition.git
+[submodule "AI-Masters"]
+	path = AI-Masters
+	url = https://github.com/Shahbazi-Amir/AI-Masters.git
